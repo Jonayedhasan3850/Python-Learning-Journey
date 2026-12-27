@@ -12,4 +12,4 @@ print(word[::-1]) #its print revarse order
 
 print(f'hello {word}, your names first word is {word[0]} ')
 print('hasan\nhasan') #1line print 
-print('hasan\thasan')
+print('hasan\thasan') #\t means 1tap space
